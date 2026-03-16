@@ -1,0 +1,50 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(77, 64, 190);
+}
+
+.fundo {
+    background-color: #b5b5b6;
+    width: 930px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.azul {
+    background-color: rgb(94, 93, 93);
+    padding: 120px;
+    margin: 10px;
+}
+
+.alongar {
+    padding-right: 450px;
+}
+
+.alonga {
+    padding-right: 739px;
+}
+
+.esticar {
+    padding-bottom: 550px;
+}
+
+.estica {
+    padding-bottom: 280px;
+}
+
+.coluna{
+    display: flex;
+    flex-direction: column;
+}
+
+.cubo{
+    padding-bottom: 271px;
+}
